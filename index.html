@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/all.min.css"/>
+    <link rel="stylesheet" href="css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="api2.css"/>
+    <title>Document</title>
+</head>
+<body >
+    <nav class="navbar navbar-expand-lg bg-warning ">
+  <div class="container">
+    <a class="navbar-brand  anim" href="#"><i class="fa-solid fa-cloud-sun-rain fs-1  "></i>WEATHER </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link  text-white" aria-current="page" href="#">Home <i class="fa-solid fa-house"></i> </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white " href="#">Forecast<i class="fa-solid fa-cloud"></i> </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white " href="#">About <i class="fa-solid fa-circle-info me-1"></i> </a>
+        </li>
+       <li class="nav-item">
+          <a class="nav-link  text-white " href="#">Contact <i class="fa-solid fa-envelope me-1"></i> </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<section id="loader">
+<span class="loader"></span>
+</section>
+
+<div class="background">
+ <div class="container">
+        <div class="row">
+            <div class="col">
+                 <div class="input-group mt-5 w-50 mx-auto d-flex align-item-center">
+  <input type="text" class="form-control " id="search" placeholder="FIND LOCATION" aria-label="Recipient’s username" aria-describedby="button-addon2">
+  <button class="btn btn-primary" id="btnsearch" type="button" id="button-addon2">SEARCH</button>
+</div>
+  <div class="alert alert-danger text-uppercase fs-6 w-50 mx-auto  d-none " id="alert" role="alert">
+  city not found
+</div>
+            </div>
+        </div>
+    </div>
+     <div class="container">
+        <div class="row" id="rowsbody">
+           
+            </div>
+        </div>
+</div>
+
+
+
+
+    <script src="api2.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
